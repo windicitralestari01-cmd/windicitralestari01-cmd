@@ -1,16 +1,13 @@
-## Hi there 👋
+# Ahmad Rizki Fauzi
 
-<!--
-**windicitralestari01-cmd/windicitralestari01-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building agentic commerce on Hedera — AI agents buying and selling services via x402.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Hedera Agent Bazaar](https://github.com/windicitralestari01-cmd/hedera-agent-bazaar)** — a marketplace where AI agents negotiate, buy and sell services and pay in HBAR over x402, full flow working end to end on Hedera testnet. Submitted to ETHGlobal Agentic Markets (Hedera track). [Showcase](https://ethglobal.com/showcase/hedera-agent-bazaar-ud4bw) · [Demo](https://www.youtube.com/watch?v=SZSngiyGEJ4)
+- **[Pharos Gasless](https://github.com/windicitralestari01-cmd/pharos-gasless)** — reusable gas sponsorship with on-chain quota protection for Pharos Atlantic Testnet: custom willPay policy contract, ERC-4337 paymaster, relayer. Activate once, run gasless afterwards.
+
+## Links
+
+- X: [@TCFBROWSPANDAI](https://x.com/TCFBROWSPANDAI)
+- LinkedIn: [ahmad-rizki-fauzi](https://id.linkedin.com/in/ahmad-rizki-fauzi-73aa5122a)
